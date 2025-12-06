@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Add to cart test</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0e454a3b-dbd7-491b-ac55-49506576d3b5</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>c844ed5b-ea21-47f8-aef4-c097f9e04c32</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Price (low to high)'</defaultValue>
+      <description></description>
+      <id>c844ed5b-ea21-47f8-aef4-c097f9e04c32</id>
+      <masked>false</masked>
+      <name>label</name>
+   </variable>
+</TestCaseEntity>

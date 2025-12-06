@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>checkout test</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ae05d6bb-9391-4363-b018-b7dce2d142c3</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>5200ebe8-26b5-47cf-bfab-a3bdfecb55f2</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Price (low to high)'</defaultValue>
+      <description></description>
+      <id>5200ebe8-26b5-47cf-bfab-a3bdfecb55f2</id>
+      <masked>false</masked>
+      <name>label</name>
+   </variable>
+</TestCaseEntity>

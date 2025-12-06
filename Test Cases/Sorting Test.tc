@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Sorting Test</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>eba65b2d-bdee-45be-b4fb-921ad419ab80</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>5f933a83-6f65-43ab-937d-247a1e5d9d0c</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Price (low to high)'</defaultValue>
+      <description></description>
+      <id>5f933a83-6f65-43ab-937d-247a1e5d9d0c</id>
+      <masked>false</masked>
+      <name>label</name>
+   </variable>
+</TestCaseEntity>
